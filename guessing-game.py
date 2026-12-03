@@ -1,7 +1,7 @@
 import tkinter as tk
 import random
 
-secret_number = random.randint(1,100)
+secret_number = random.randint(1,10)
 
 def check_guess():
     guess=int(entry.get())
@@ -29,7 +29,7 @@ title.pack(pady=20)
 #Instructions
 instruction = tk.Label(
    window,
-   text = "Guess a number between 1 and 100"
+   text = "Guess a number between 1 and 10"
 )
 instruction.pack()
 
